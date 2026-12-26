@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Lightweight syslog receiver: Alpine Linux + rsyslog.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="syslog" \
       org.opencontainers.image.description="Lightweight rsyslog server that receives remote syslog over UDP and TCP and writes one log file per sending host." \
